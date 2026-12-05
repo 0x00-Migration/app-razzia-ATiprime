@@ -1,2 +1,10 @@
 node_modules/
 .acde/
+
+# The upstream checkout the vendored build comes from (300 MB, its own .git);
+# vendor/razzia/ holds the built module, the licence and the patch notes.
+vendor/razzia-src/
+
+# Local run output
+dev*.log
+shot-*.png

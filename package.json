@@ -1,5 +1,7 @@
 {
-  "name": "my-app",
+  "name": "razzia",
+  "version": "4.1.1",
+  "description": "Razzia (v4.1.1) migrated to Dopame OS: one backend, one port",
   "private": true,
   "type": "module",
   "scripts": {
